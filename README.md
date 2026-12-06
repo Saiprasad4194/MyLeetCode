@@ -210,5 +210,6 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0175-combine-two-tables) |
+| [0595-big-countries](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0620-not-boring-movies) |
 <!---LeetCode Topics End-->
