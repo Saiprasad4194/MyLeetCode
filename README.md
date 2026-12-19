@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0048-rotate-image) |
 | [0171-excel-sheet-column-number](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -71,6 +72,7 @@
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0048-rotate-image) |
 | [0120-triangle](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -213,4 +215,8 @@
 | [0595-big-countries](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0595-big-countries) |
 | [0620-not-boring-movies](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0627-swap-sex-of-employees) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
