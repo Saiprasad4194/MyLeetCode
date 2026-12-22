@@ -72,6 +72,7 @@
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0048-rotate-image) |
 | [0120-triangle](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -200,6 +201,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
