@@ -41,6 +41,7 @@
 | [3870-count-commas-in-range](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3945-digit-frequency-score) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Saiprasad4194/MyLeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
@@ -62,6 +63,7 @@
 | [1927-sum-game](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1927-sum-game) |
 | [3280-convert-date-to-binary](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -136,6 +138,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3894-traffic-signal-color](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
