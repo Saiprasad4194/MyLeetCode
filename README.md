@@ -65,6 +65,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0397-integer-replacement) |
 | [1486-xor-operation-in-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3370-smallest-number-with-all-set-bits) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -111,6 +112,7 @@
 | ------- |
 | [0120-triangle](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0397-integer-replacement](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0397-integer-replacement) |
 | [1025-divisor-game](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1025-divisor-game) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Brainteaser
@@ -138,6 +140,7 @@
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0397-integer-replacement](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0397-integer-replacement) |
 | [0942-di-string-match](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0942-di-string-match) |
 | [1927-sum-game](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1927-sum-game) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Saiprasad4194/MyLeetCode/tree/master/4000-largest-integer-with-given-digit-sum) |
@@ -226,4 +229,8 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0155-min-stack) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
