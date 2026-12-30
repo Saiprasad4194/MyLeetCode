@@ -61,6 +61,7 @@
 | [1360-number-of-days-between-two-dates](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1360-number-of-days-between-two-dates) |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
 | [1927-sum-game](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1927-sum-game) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3280-convert-date-to-binary](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3894-traffic-signal-color) |
@@ -86,6 +87,7 @@
 | [0819-most-common-word](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0819-most-common-word) |
 | [0942-di-string-match](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0942-di-string-match) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -106,6 +108,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0819-most-common-word](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0819-most-common-word) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1742-maximum-number-of-balls-in-a-box) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 | [3945-digit-frequency-score](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3945-digit-frequency-score) |
@@ -152,6 +155,7 @@
 | ------- |
 | [0819-most-common-word](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0819-most-common-word) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1742-maximum-number-of-balls-in-a-box) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Saiprasad4194/MyLeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Saiprasad4194/MyLeetCode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Number Theory
 |  |
