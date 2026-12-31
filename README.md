@@ -240,4 +240,8 @@
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/Saiprasad4194/MyLeetCode/tree/master/0397-integer-replacement) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Saiprasad4194/MyLeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
